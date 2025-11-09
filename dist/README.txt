@@ -1,0 +1,1 @@
+Place static assets here (resume.pdf, images, icons). Ensure resume is named resume.pdf for the About section download link.

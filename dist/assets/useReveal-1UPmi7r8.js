@@ -1,0 +1,2 @@
+import{r as o}from"./index-B2_qfe3n.js";function c(s=".reveal"){o.useEffect(()=>{const n=Array.from(document.querySelectorAll(s));if(!("IntersectionObserver"in window)){n.forEach(e=>e.classList.add("revealed"));return}const r=new IntersectionObserver(e=>{e.forEach(t=>{t.isIntersecting&&(t.target.classList.add("revealed"),r.unobserve(t.target))})},{threshold:.15});return n.forEach(e=>r.observe(e)),()=>r.disconnect()},[s])}export{c as u};
+//# sourceMappingURL=useReveal-1UPmi7r8.js.map
